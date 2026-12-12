@@ -1,5 +1,9 @@
 # ztuio
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1462990209.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872130436&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 ztuio 提供文本终端界面的几何、定宽行和 ANSI 帧差分。调用方提供已排版的当前帧与上一帧，库通过 `core::fmt::Write` 输出需要更新的行、终端模式与光标位置。
 
 库使用 `#![no_std]` 和 `#![forbid(unsafe_code)]`，仅引用 `core`，没有第三方依赖。字符串、帧和输出缓冲由调用方持有，库内部不申请堆内存。测试、示例和基准使用 `std`。[源码](src/lib.rs) · [依赖声明](Cargo.toml)
